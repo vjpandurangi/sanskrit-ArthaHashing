@@ -1,0 +1,8 @@
+# Core — no third-party dependencies for the base algorithms
+# (only Python stdlib: hashlib, unicodedata, re, base64, json, dataclasses)
+
+# Testing
+pytest>=8.0
+pytest-cov>=5.0
+
+# ArthaHash backend (see ArthaHash/backend/requirements.txt)

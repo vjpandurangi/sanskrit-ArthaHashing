@@ -1,0 +1,14 @@
+# sandhi_lexicon.txt — user-extensible stem list for sandhi_splitter.py
+#
+# One Devanagari stem per line (UTF-8). Lines starting with '#' are comments.
+# Entries here are merged with the built-in _CORE_LEXICON at import time and
+# drive lexicon-assisted splitting:
+#   • a-class savarṇa dīrgha   विपाटन + अधिक → विपाटनाधिक  (a/ā + a/ā → ā)
+#   • plain samāsa concatenation  अधिक + पटु → अधिकपटु
+#
+# A token is split ONLY when it decomposes completely into known stems, so
+# adding the right stems here lets more compounds resolve without risking
+# false positives on ordinary words. Use citation/stem forms as they appear
+# inside compounds (e.g. महा, सत्य, राज).
+#
+# Add your stems below:
